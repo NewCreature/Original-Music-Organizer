@@ -144,6 +144,10 @@ v0.6
 [ ]MIDI player needs to find the latest program changes when seeking so the
    instrumentation remains correct.
 
+[ ]Allow artists, albums, and songs to be favorited.
+
+[ ]Allow filtering artists, albums, and songs by favotites.
+
 [ ]File selectors not working when running from bundle on MacOS.
 
 [ ]Library doesn't update after adding new music to folder.
