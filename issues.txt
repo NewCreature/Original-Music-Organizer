@@ -141,6 +141,9 @@ v0.6
 
 [X]Add profile dialog doesn't confirm/cancel properly.
 
+[ ]MIDI player needs to find the latest program changes when seeking so the
+   instrumentation remains correct.
+
 [ ]File selectors not working when running from bundle on MacOS.
 
 [ ]Library doesn't update after adding new music to folder.
