@@ -141,6 +141,15 @@ v0.6
 
 [X]Add profile dialog doesn't confirm/cancel properly.
 
+[ ]GBS files with multiple tracks only include the first track when playing
+   them from the library.
+
+   [ ]Look into file and library databases. It's possible the information there
+      is oncorrect. If so, we can delete the data and regenerate it to see if
+      there is a problem with the library scanner. It's possible the library
+      scanner was broken at some point and regenerating the data will fix the
+      issue.
+
 [ ]MIDI player needs to find the latest program changes when seeking so the
    instrumentation remains correct.
 
