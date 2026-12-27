@@ -308,15 +308,15 @@ static void frontend_logic(void * data, int flags)
   bool was_search = false;
 
   omo_file_chooser_logic(frontend_data->ui);
-  if(frontend_data->ui->ui_artist_search_element->flags & D_GOTFOCUS)
+  if(frontend_data->ui->ui_artist_search_element && (frontend_data->ui->ui_artist_search_element->flags & D_GOTFOCUS))
   {
     was_search = true;
   }
-  else if(frontend_data->ui->ui_album_search_element->flags & D_GOTFOCUS)
+  else if(frontend_data->ui->ui_album_search_element && (frontend_data->ui->ui_album_search_element->flags & D_GOTFOCUS))
   {
     was_search = true;
   }
-  else if(frontend_data->ui->ui_song_search_element->flags & D_GOTFOCUS)
+  else if(frontend_data->ui->ui_song_search_element && (frontend_data->ui->ui_song_search_element->flags & D_GOTFOCUS))
   {
     was_search = true;
   }
